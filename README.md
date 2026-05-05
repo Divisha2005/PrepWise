@@ -149,7 +149,7 @@ Main packages used:
 
 ## 👨‍💻 Author
 
-Harshana Ghai
+Divisha Gupta
 
 ---
 
